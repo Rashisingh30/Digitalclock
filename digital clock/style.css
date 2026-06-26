@@ -1,0 +1,20 @@
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#222;
+font-family:Arial;
+}
+
+.clock{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+#time{
+font-size:50px;
+color:#333;
+}
